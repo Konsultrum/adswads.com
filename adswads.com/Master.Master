@@ -1,0 +1,79 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Master.master.cs" Inherits="adswads.com.Master" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head runat="server">
+    <title>AdsWads.com</title>
+   
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+    body
+    {
+        margin:0px;
+        font-family:Arial;
+        font-size:12px;
+        font-weight:normal;
+        color:#333333;
+    }
+    td .cc_col
+    {
+        padding-left:5px;
+        padding-right:5px;
+        border-right:solid 1px #666666;    
+    }
+    #header
+    {
+        background:#0f0f0f;
+        position:fixed;
+        top:0px;
+        left:0px;
+        height:95px;  
+        width:100%;
+        z-index:100000;
+        text-align:left;
+        vertical-align:middle;    
+    }
+    #footer
+    {
+        background:#2A2F36;
+        position:fixed;
+        bottom:0px;
+        left:0px;
+        height:28px;   
+        width:100%;
+        z-index:999999;       
+    }
+    #middle
+    {
+        position:absolute;
+        top:95px;
+        padding-bottom:28px;
+        left:0px;
+        width:100%;  
+        z-index:1;
+    }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+    <div id="header">
+       <table cellpadding="0" cellspacing="0" width="100%" style="height:95px;" ><tr>
+       <td align="center" valign="middle" width="150">
+       <img src="images/adswads_logo.png" />
+       </td>
+       <td>asdf</td>
+       </tr></table> 
+    </div>
+        <div id="middle">
+        <asp:ContentPlaceHolder ID="ContentBody" runat="server">
+
+        </asp:ContentPlaceHolder>
+        <br /><br />
+        </div>
+    <div id="footer"></div>
+    
+    </form>
+</body>
+</html>

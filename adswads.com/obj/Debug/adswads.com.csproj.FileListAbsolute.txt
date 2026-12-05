@@ -1,0 +1,8 @@
+d:\clients\adswads.com\adswads.com\bin\adswads.com.dll
+d:\clients\adswads.com\adswads.com\bin\adswads.com.pdb
+d:\clients\adswads.com\adswads.com\obj\Debug\ResolveAssemblyReference.cache
+d:\clients\adswads.com\adswads.com\obj\Debug\adswads.com.dll
+d:\clients\adswads.com\adswads.com\obj\Debug\adswads.com.pdb
+E:\clients2\adswads.com\adswads.com\obj\Debug\ResolveAssemblyReference.cache
+E:\clients2\adswads.com\adswads.com\obj\Debug\adswads.com.dll
+D:\clients2\adswads.com\adswads.com\obj\Debug\adswads.com.dll
